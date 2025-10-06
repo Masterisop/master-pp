@@ -1,0 +1,75 @@
+# Privacy Policy for Master Bot
+
+Effective Date: 10/06/25
+
+Thank you for choosing **Master**. This privacy policy explains how our bot collects, uses, and protects information when you use it on Discord.
+
+---
+
+## 1. Information We Collect
+
+Master Bot may collect the following types of information:
+
+* **User IDs & Server IDs** – to identify servers and users for configuration and command execution.
+* **Messages or Command Inputs** – only when necessary to process bot commands.
+* **Server Settings/Preferences** – stored to provide custom features (e.g., prefixes, automod, configuration).
+
+We **do not** collect personal data such as emails, passwords, or payment information.
+
+---
+
+## 2. How We Use Information
+
+We use collected data only for:
+
+* Executing bot commands.
+* Remembering server preferences and configurations.
+* Ensuring moderation, anti-nuke, automod, and other bot features function properly.
+
+---
+
+## 3. Data Storage & Security
+
+* Stored data (if any) is kept securely in our database.
+* We do not share, sell, or trade your data with third parties.
+* Reasonable measures are taken to protect data from unauthorized access.
+
+---
+
+## 4. Data Retention & Removal
+
+* Data is stored only as long as necessary for the bot’s functionality.
+* Server owners/admins can request data removal at any time by contacting the developer.
+* If the bot is removed from a server, related data may also be deleted automatically.
+
+---
+
+## 5. Third-Party Services
+
+Master Bot runs on Discord and follows [[Discord’s Privacy Policy](https://discord.com/privacy)](https://discord.com/privacy).
+We are not responsible for how Discord handles your data.
+
+---
+
+## 6. Your Rights
+
+* You can request deletion of your server’s data.
+* You can stop data collection by removing Master Bot from your server.
+
+---
+
+## 7. Changes to This Policy
+
+We may update this policy from time to time. Any changes will be posted on the GitHub repository hosting this policy.
+
+---
+
+## 8. Contact
+
+For questions, concerns, or data removal requests, please contact:
+**Developer: Master (mastermaybe)]**
+**Email: khadiyamayank07@gmail.com**
+
+---
+
+*By inviting and using Master Bot, you agree to this Privacy Policy.*
